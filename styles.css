@@ -1,0 +1,130 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #FFDE00;
+}
+
+/* Mise en forme */
+h3{
+    font-size:16px;
+}
+
+a{color: #000000;}
+
+button{
+    color:#fff;
+    background: #4c4100;
+}
+
+
+/* Chatbot */ 
+
+div.chatbot{
+    margin:auto;
+    background:#ffffff;
+    box-shadow:0px 10px 40px rgba(100, 100, 100, 0.5);
+}
+div.chatbot header{
+    background:#FFDE00;
+    padding:20px;
+    display: flex;
+}
+div.chatbot main{
+    padding:20px;
+    height:30vh;
+    min-height:300px;
+    overflow-y: auto;
+}
+div.chatbot footer{
+    background:#FFDE00;
+    padding:20px;
+}
+
+div.chatbot header h3{
+    margin-top:16px;
+}
+div.chatbot header h3 em{
+    font-size:0.7rem;
+    color:#000000; 
+    display:block;
+}
+div.chatbot main ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display: flex;
+    flex-direction: column;
+}
+div.chatbot main ul li{
+    margin-bottom: 10px;
+    background-color: #fbf5ca;
+    padding: 10px;
+    border-radius: 8px;
+    width: 77%;
+}
+div.chatbot main ul li h6{
+    font-size:1rem;
+    margin:0 0 10px 0;
+    color:#BA6800;
+} 
+div.chatbot main ul li:nth-child(odd){
+    align-self: flex-end;
+}
+div.chatbot main ul li:nth-child(odd) h6{
+    color:#DE7D02;
+}
+div.chatbot header figure{
+    width:60px; 
+    height:60px; 
+    vertical-align:middle; 
+    margin:0 16px 0 0; 
+    padding:4px;
+    background-color:rgba(255, 255, 255, 0.7);
+}
+div.chatbot header figure img{
+    width:100%;
+}
+div.chatbot footer form{
+    display:flex;
+}
+div.chatbot footer form > textarea,
+div.chatbot footer form > button{
+    display:block;
+    height:90px;
+    padding:16px;
+    border:none;
+}
+div.chatbot footer form > textarea{
+    flex:1;
+}
+div.chatbot footer form > button img{
+    width:24px;
+    height:24px;
+}
+
+
+@media screen and (min-width:700px){
+    html{
+
+    }
+    body{
+        background:#fff4ab;
+    }
+    div{
+
+    }
+    
+}
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
